@@ -1,8 +1,8 @@
 # Hey, I’m Alejandro Castillo 👋
 
-### Frontend Developer · IT Support
+### Frontend Engineering
 
-Most people call me **AJ**. Working in IT support taught me to pay attention to the moment someone gets stuck. That’s where I like to start when I build an interface.
+Most people call me **AJ**. I like building things people can try right away, whether that’s designing a print, planning a budget, or putting together a color palette.
 
 I work with **React, JavaScript and TypeScript**. Lately I’ve been exploring how small details make an app easier to use, from keeping a shopping bag intact after a refresh to showing useful results when an API is offline.
 
