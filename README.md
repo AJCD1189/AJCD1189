@@ -1,4 +1,4 @@
-# Hey, I’m Alejandro Castillo 👋
+# Hey, I’m Alejandro Castillo <picture><source media="(prefers-reduced-motion: reduce)" srcset="https://github.githubassets.com/images/icons/emoji/unicode/1f44b.png"><img src="https://user-images.githubusercontent.com/18350557/176309783-0785949b-9127-417c-8b55-ab5a4333674e.gif" alt="Waving hand" width="40"></picture>
 
 ### Frontend Engineering
 
