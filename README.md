@@ -6,7 +6,7 @@ Most people call me **AJ**. I like building things people can try right away, wh
 
 I work with **React, JavaScript and TypeScript**. Lately I’ve been exploring how small details make an app easier to use, from keeping a shopping bag intact after a refresh to showing useful results when an API is offline.
 
-[Explore my portfolio](https://github.com/AJCD1189/alejandro-castillo-portfolio) &nbsp; · &nbsp; [Browse my repositories](https://github.com/AJCD1189?tab=repositories)
+[Explore my portfolio](https://ajcd1189.github.io/) &nbsp; · &nbsp; [Browse my repositories](https://github.com/AJCD1189?tab=repositories)
 
 ### Tools I use
 
